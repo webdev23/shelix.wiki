@@ -1,5 +1,5 @@
 ### Base layout
-![Screenshot_2024-03-07_03-53-29](https://github.com/webdev23/shelix/assets/2503337/4183caed-191d-42b9-ba77-14bee7650227)
+![Shelix_IDE](https://github.com/webdev23/shelix/assets/2503337/4183caed-191d-42b9-ba77-14bee7650227)
 
 ### Popup
 ![Shelix_IDE](https://github.com/webdev23/shelix/assets/2503337/37f558bf-b2a1-4557-ad68-bd56d429cf7c)
